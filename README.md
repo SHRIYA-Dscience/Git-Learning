@@ -72,3 +72,10 @@ add - add new or chnaged file in your working diractory to the git stagging area
 commit - it is the record of chnage 
 
 `git commit -m <Some message>`
+
+---
+## Push Command 
+
+push - upload local repo content to remote repo 
+
+`git push orign main`   
