@@ -35,3 +35,40 @@ Clone - Cloning the repository on our local machine
 Status - display the state of code 
 
 `git status`
+
+ls -Force - In PowerShell, ls -Force means list all files and folders, including hidden and system items.
+
+Breakdown
+- ls – Lists files and directories in the current location.
+- -Force – Also displays hidden files, system files, and other normally hidden items.
+
+` ls `
+
+` ls -Force `
+
+---
+
+**untracked**
+
+new file that git doesn't yet track 
+
+**modified**
+changed
+
+**staged**
+file is already to be committed
+
+**unmodified**
+unchanged
+
+---
+
+## Add & Commit
+
+add - add new or chnaged file in your working diractory to the git stagging area. 
+
+`git add <file name>`
+
+commit - it is the record of chnage 
+
+`git commit -m <Some message>`
