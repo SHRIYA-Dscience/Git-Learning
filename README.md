@@ -25,3 +25,13 @@ Purpose: Displays your current Git configuration.
 This helps you verify whether your Git identity has been configured correctly.
 
 `git config --list`
+
+---
+### Clone & Status
+Clone - Cloning the repository on our local machine 
+
+`git clone <source link>`
+
+Status - display the state of code 
+
+`git status`
